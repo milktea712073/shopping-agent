@@ -70,3 +70,30 @@ footer{color:var(--ink-2);font-size:12px}
 .product-art.peach .bottle{background:linear-gradient(100deg,#ce9c85,#edc7b1 45%,#d9aa92)}
 .product-art .pump,.product-art .pump:before{background:#34483d}
 .product-art .bottle-label{background:#f0efe4;color:#425440}
+/* 寬螢幕：AI 助理固定在右側，不遮住商品 */
+@media(min-width:1100px){
+ main.with-assistant{margin-right:428px;margin-left:24px;max-width:none}
+ main.with-assistant .workspace>.floating-assistant{top:16px;bottom:16px;right:16px;height:auto;max-height:none;width:396px}
+ main.with-assistant .assistant-launcher{display:none}
+ body:has(main.with-assistant) header{padding-right:440px}
+ main.with-assistant .product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ main.with-assistant .product-art{height:175px}
+}
+/* 頁尾文字避開右下角的 AI 按鈕 */
+@media(min-width:700px){footer{padding-right:210px}}
+/* 非全螢幕的中等寬度視窗：側欄縮窄、商品改兩欄 */
+@media(min-width:860px) and (max-width:1099px){
+ main.with-assistant{margin-right:360px;margin-left:16px;max-width:none;padding:0 12px}
+ main.with-assistant .workspace>.floating-assistant{top:12px;bottom:12px;right:12px;height:auto;max-height:none;width:336px}
+ main.with-assistant .assistant-launcher{display:none}
+ body:has(main.with-assistant) header{padding-right:368px}
+ main.with-assistant .product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ main.with-assistant .product-art{height:165px}
+ main.with-assistant .guide-text{min-width:0}
+}
+/* 窄視窗（含縮放後的半螢幕、手機）：AI 助理改為下方抽屜，上方仍看得到任務步驟與頁面 */
+@media(max-width:859px){
+ main.with-assistant{padding-bottom:58vh}
+ main.with-assistant .workspace>.floating-assistant{left:0;right:0;bottom:0;top:auto;width:100%;height:56vh;max-height:none;border-radius:16px 16px 0 0;border-bottom:0;box-shadow:0 -8px 30px #1c243026}
+ main.with-assistant .assistant-launcher{display:none}
+}
