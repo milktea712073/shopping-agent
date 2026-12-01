@@ -1,0 +1,2 @@
+import type {Product} from '../config';
+export function ProductArt({product,small=false}:{product:Product;small?:boolean}){return <div className={`product-art ${product.color} ${small?'small':''}`} aria-hidden="true"><div className="art-orbit"/><div className="bottle"><div className="pump"/><div className="bottle-label"><span>{product.brand.split(' ')[0]}</span><i>BOTANICAL<br/>SHAMPOO</i><b>{product.name.slice(0,2)}</b><small>500 mL</small></div></div><span className="art-note">DAILY HAIR RITUAL</span></div>}

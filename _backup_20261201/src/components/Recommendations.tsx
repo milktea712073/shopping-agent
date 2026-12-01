@@ -1,0 +1,3 @@
+import {comparisonCriteria,products,recommendations} from '../config';
+import {Plus} from 'lucide-react';
+export function Recommendations({onAdd}:{onAdd?:(id:string)=>void}){return <section className="recommendation-list" aria-label="AI 比較結果與三款推薦"><h3>六款比較結果 · 推薦三款</h3><p>{comparisonCriteria}</p>{recommendations.map((item,i)=>{const product=products.find(p=>p.id===item.id)!;return <div className="recommendation-item" key={item.id}><strong>{i+1}. {product.name}</strong><p>NT$ {product.price} · {product.volume} mL</p><p>{item.reason}</p>{onAdd&&<button className="recommendation-add" aria-label={`推薦加購：${product.name}`} onClick={()=>onAdd(item.id)}><Plus size={15}/>加入購物車 · NT$ {product.price}</button>}</div>})}</section>}
