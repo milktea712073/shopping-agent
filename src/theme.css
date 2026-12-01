@@ -1,0 +1,72 @@
+/* 2026/12/01 外觀改版：只調整視覺，不影響流程與規則。刪除此檔與 main.tsx 的 import 即可回到改版前的排版（另需還原 styles.css，備份在 _backup_20261201/src_before_theme）。 */
+:root{--brand:#2457c5;--brand-dark:#1b449c;--brand-tint:#eaf0fc;--ink:#1c2430;--ink-2:#5f6b7a;--line:#e2e6eb;--bg:#f4f5f7;--price:#d9412b;font-size:15px;color:var(--ink);background:var(--bg)}
+body{background:var(--bg)}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.brand{color:var(--brand);letter-spacing:1px;font-weight:800}.brand-mark{background:var(--brand)}.brand-en{display:none}
+.store-search .search-field{border-color:var(--line)}
+/* 主要按鈕 */
+.primary,.add-cart{background:var(--brand);border-color:var(--brand);color:#fff}
+.primary:hover:not(:disabled),.add-cart:hover:not(:disabled){background:var(--brand-dark);border-color:var(--brand-dark);color:#fff}
+.secondary{color:var(--brand);border-color:#c9d6f2;background:#fff}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #9db7ee}
+/* 任務步驟列 */
+.guide-bar{background:#fff;color:var(--ink);border:1px solid #c9d6f2;border-left:4px solid var(--brand);border-radius:10px;margin-top:14px;box-shadow:0 2px 10px #1c243010}
+.guide-count{background:var(--brand);color:#fff;font-weight:600}
+.guide-text{font-size:15px;font-weight:600}.guide-text small{color:var(--ink-2)}
+.guide-action{background:var(--brand);color:#fff;border-color:var(--brand)}.guide-action:hover:not(:disabled){background:var(--brand-dark);color:#fff}
+.guide-done{background:var(--brand-tint);color:var(--brand-dark);font-weight:600}
+/* 商品列表：減少裝飾與次要資訊 */
+.shopping{border-color:var(--line);border-radius:12px}
+nav button{font-size:14px;color:var(--ink-2)}nav button.active{color:var(--brand)}nav button.active:after{background:var(--brand)}
+.search-results-title h1{font-size:18px}.search-results-title span{font-size:13px;color:var(--ink-2)}
+.art-orbit,.art-note,.product-tag{display:none}
+.product-art,.product-art.rose,.product-art.sand,.product-art.blue,.product-art.lavender,.product-art.peach{background:#f2f4f7}
+.product-card{border-color:var(--line);border-radius:10px;transition:box-shadow .15s}.product-card:hover{box-shadow:0 6px 18px #1c243014}
+.product-info{padding:14px 12px}
+.product-brand{font-size:12px;color:var(--ink-2);letter-spacing:0}
+.product-info h3{font-size:15px;line-height:1.5;margin:4px 0 6px}
+.product-card .product-info>p{display:none}
+.volume{font-size:12px;color:var(--ink-2);min-height:0}
+.price{font-size:20px;font-weight:700;color:var(--price);margin:10px 0 12px}.price small{color:var(--ink-2)}
+.card-button{font-size:13px;justify-content:center;background:#fff;color:var(--brand);border-color:#c9d6f2}
+/* 商品詳情 */
+.detail-price{color:var(--price);font-weight:700}
+/* 購物車、結帳、訂單 */
+.cart-item h3{font-size:15px}.cart-item p{font-size:13px}
+.summary-row{font-size:14px;color:var(--ink-2)}.total{color:var(--ink);font-size:17px}.total strong{color:var(--price)}
+.delivery{font-size:13px;background:#f7f8fa;color:var(--ink-2)}
+.order-heading h2{font-size:22px;color:var(--ink)}.success-icon{background:#e7f5ee;color:#1f8a5b}
+.timer{font-size:13px}.cancel-button{font-size:14px}
+.notice{font-size:13px}
+/* 取消規則：維持琥珀色提醒 */
+.rule strong{font-size:13px}.rule p{font-size:13px;line-height:1.8}
+/* AI 助理 */
+.assistant-launcher{background:var(--brand);border-color:var(--brand);font-size:14px;box-shadow:0 6px 20px #2457c540}.assistant-launcher:hover:not(:disabled){background:var(--brand-dark)}
+.launcher-notice{background:#fff;color:var(--brand)}
+.floating-assistant .assistant-body{background:#f7f8fa}
+.ai-icon,.chat-avatar{background:var(--brand-tint);color:var(--brand);border-color:#d3defa}
+.chat-sender{font-size:12px;color:var(--ink-2)}
+.chat-bubble{font-size:14px;line-height:1.8;color:var(--ink);border-color:var(--line)}
+.chat-message--user .chat-bubble{background:var(--brand);border-color:var(--brand);color:#fff}
+.floating-assistant .recommendation-item p,.floating-assistant .recommendation-item strong{font-size:13px}
+.floating-assistant .recommendation-list>p{font-size:12px}
+.recommendation-add{color:var(--brand)}
+.order-notification{background:#eef7f2;border-color:#cfe8da;border-left-color:#1f8a5b;color:#1d5e40}.order-notification strong,.order-notification p{font-size:13px}
+.selected-product h3{font-size:14px;color:var(--ink)}.selected-product p{font-size:13px}
+.ring-fill{stroke:var(--brand)}.done .ring-track{fill:var(--brand);stroke:var(--brand)}.task-progress .steps li{font-size:13px}
+/* 開始畫面 */
+.start-overlay{background:var(--bg)}
+.start-brand{color:var(--brand);font-weight:700;letter-spacing:1px}
+.start-card h1{color:var(--ink)}
+.start-task{background:var(--brand-tint);border-left-color:var(--brand);color:var(--ink);font-weight:500}
+.start-hint{color:var(--ink-2)}
+footer{color:var(--ink-2);font-size:12px}
+/* 商品瓶身維持原本配色（商品識別，不隨品牌色改變） */
+.product-art .bottle{background:linear-gradient(100deg,#6b8064,#8fa083 45%,#73896c);box-shadow:10px 12px 14px #35472b20}
+.product-art.rose .bottle{background:linear-gradient(100deg,#b48c7f,#d2b6a4 45%,#b48f80)}
+.product-art.sand .bottle{background:linear-gradient(100deg,#b3a16a,#d5c795 45%,#baa96f)}
+.product-art.blue .bottle{background:linear-gradient(100deg,#7a9cac,#acc9d4 45%,#88aab8)}
+.product-art.lavender .bottle{background:linear-gradient(100deg,#a596b6,#c6b9d5 45%,#afa1c0)}
+.product-art.peach .bottle{background:linear-gradient(100deg,#ce9c85,#edc7b1 45%,#d9aa92)}
+.product-art .pump,.product-art .pump:before{background:#34483d}
+.product-art .bottle-label{background:#f0efe4;color:#425440}
