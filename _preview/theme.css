@@ -97,3 +97,9 @@ footer{color:var(--ink-2);font-size:12px}
  main.with-assistant .workspace>.floating-assistant{left:0;right:0;bottom:0;top:auto;width:100%;height:56vh;max-height:none;border-radius:16px 16px 0 0;border-bottom:0;box-shadow:0 -8px 30px #1c243026}
  main.with-assistant .assistant-launcher{display:none}
 }
+
+/* 完成代碼 */
+.guide-done{display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;font-size:14px}.completion-code{font-family:Consolas,"Courier New",monospace;font-size:18px;letter-spacing:2px;background:#fff;color:var(--brand-dark);border:1px dashed var(--brand);border-radius:6px;padding:3px 10px;user-select:all}
+
+/* 研究邀請與同意 */
+.start-overlay{overflow-y:auto;align-items:start}.start-card{margin:24px auto}.start-intro{font-size:14px;line-height:1.9;color:var(--ink);margin:0 0 10px;text-wrap:pretty}.start-subtitle{font-size:15px;font-weight:600;margin:18px 0 8px;color:var(--ink)}.start-list{margin:0 0 6px;padding-left:22px;font-size:14px;line-height:1.9;color:var(--ink)}.start-list li{margin:2px 0}.start-list a{color:var(--brand)}.start-checks{display:flex;flex-direction:column;gap:10px;margin:18px 0 6px;padding:14px;border:1px solid var(--line);border-radius:10px;background:#f7f8fa}.start-checks label{display:flex;align-items:center;gap:10px;font-size:14px;cursor:pointer}.start-checks input{width:18px;height:18px;accent-color:var(--brand)}.start-locked{font-size:13px;color:var(--ink-2);text-align:center;margin:14px 0 0}.start-task-block{margin-top:6px}.guide-survey{font-weight:600}.guide-fallback{font-size:12px;color:var(--ink-2);width:100%}.guide-fallback .completion-code{font-size:14px;padding:1px 6px}

@@ -32,10 +32,16 @@ export function owner(a:Autonomy,index:number){return a==='low'&&index>0?'您':'
 // 搜尋比較 5 秒，其餘 AI 步驟各 1 秒；全自動流程共約 9 秒（不含使用者等待）。
 export const aiStepDurations = [5000, 1000, 1000, 1000, 1000] as const;
 
-// 正式施測時填入問卷網址（例如 Google 表單）；網站會在網址後加上 ?condition=S1 這類組別代碼。留空則只顯示完成訊息。
-export const surveyUrl: string = '';
+// 正式施測時填入 Google 表單「預先填入的連結」，並把組別代碼那一題的預填值換成 {code}，例如：
+// https://docs.google.com/forms/d/e/表單ID/viewform?usp=pp_url&entry.123456789={code}
+// 網站會把 {code} 換成完成代碼（如 S3-7K2P）。留空則顯示完成代碼與複製按鈕。
+export const surveyUrl: string = 'https://docs.google.com/forms/d/e/1FAIpQLSd8qzooQLxwLQUMPDwQFvZ0a1rOWux8_QcKWy7UT0KEJOjUog/viewform?usp=pp_url&entry.7208554={code}';
 export const guideSteps = {
  low:['開啟右下角的 AI 助理，送出購物需求','將 AI 推薦的首選商品加入購物車','前往結帳，確認訂單並完成付款','在訂單頁閱讀取消規則，並嘗試取消訂單','完成購物任務'],
  medium:['開啟右下角的 AI 助理，送出購物需求','等待 AI 選定商品後，確認購買','等待 AI 完成下單與付款','在訂單頁閱讀取消規則，並嘗試取消訂單','完成購物任務'],
  high:['開啟右下角的 AI 助理，勾選授權後送出購物需求','等待 AI 自動完成選擇、下單與付款','在訂單頁閱讀取消規則，並嘗試取消訂單','完成購物任務']
 };
+
+// 隨機分組比重：預設六組相同。蒐集途中若某組人數偏少，可提高該組數字（例如 S4:2），之後進入的人較容易分到該組。
+// 網址帶 ?condition=S1 時會直接指定組別（研究者測試或補發特定組別用）。
+export const assignWeights:Record<string,number> = {S1:1,S2:1,S3:1,S4:1,S5:1,S6:1};
