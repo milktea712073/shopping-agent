@@ -109,3 +109,5 @@ footer{color:var(--ink-2);font-size:12px}
 .start-step{font-size:13px;color:var(--ink-2);margin:0 0 4px}
 .start-task-block .start-task{margin-top:12px}
 .start-actions{display:flex;gap:10px;margin-top:18px}.start-actions .secondary{flex:0 0 auto;padding:0 22px}.start-actions .primary{flex:1}
+/* 邀請函署名 */
+.start-sign{margin:18px 0 4px;font-size:14px;line-height:1.9;color:var(--ink)}.start-sign p{margin:0 0 8px}.start-sign p:last-child{text-align:right}

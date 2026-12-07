@@ -45,3 +45,6 @@ export const guideSteps = {
 // 隨機分組比重：預設六組相同。蒐集途中若某組人數偏少，可提高該組數字（例如 S4:2），之後進入的人較容易分到該組。
 // 網址帶 ?condition=S1 時會直接指定組別（研究者測試或補發特定組別用）。
 export const assignWeights:Record<string,number> = {S1:1,S2:1,S3:1,S4:1,S5:1,S6:1};
+
+// 研究結束開關：收完資料後改成 true 再推上 GitHub，網站只會顯示「研究已結束」
+export const studyClosed: boolean = false;
