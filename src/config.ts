@@ -38,7 +38,7 @@ export const aiStepDurations = [5000, 1000, 1000, 1000, 1000] as const;
 export const surveyUrl: string = 'https://docs.google.com/forms/d/e/1FAIpQLSd8qzooQLxwLQUMPDwQFvZ0a1rOWux8_QcKWy7UT0KEJOjUog/viewform?usp=pp_url&entry.7208554={code}';
 export const guideSteps = {
  low:['開啟右下角的 AI 助理，送出購物需求','將 AI 推薦的首選商品加入購物車','前往結帳，確認訂單並完成付款','在訂單頁閱讀取消規則，並嘗試取消訂單','完成購物任務'],
- medium:['開啟右下角的 AI 助理，送出購物需求','等待 AI 選定商品後，確認購買','等待 AI 完成下單與付款','在訂單頁閱讀取消規則，並嘗試取消訂單','完成購物任務'],
+ medium:['開啟右下角的 AI 助理，送出購物需求','等待 AI 選定商品後，到購物車頁面確認購買','等待 AI 完成下單與付款','在訂單頁閱讀取消規則，並嘗試取消訂單','完成購物任務'],
  high:['開啟右下角的 AI 助理，勾選授權後送出購物需求','等待 AI 自動完成選擇、下單與付款','在訂單頁閱讀取消規則，並嘗試取消訂單','完成購物任務']
 };
 
